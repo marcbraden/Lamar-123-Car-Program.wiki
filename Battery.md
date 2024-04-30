@@ -1,0 +1,1 @@
+Here's the [datasheet](file:///C:/Users/Marc.Braden/Downloads/REC36-12I_DATASHEET.pdf) for the Yuasa batteries we have.  The 36 Ahr life is for a 20 hour discharge!  It drops to 32 Ahr for 10 hours.  What about 90 minutes?
